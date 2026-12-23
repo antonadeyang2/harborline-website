@@ -7,7 +7,7 @@ permissions:
 jobs:
   page:
     runs-on: ubuntu-latest
-    environment: github-pages
+    environment: preview
     steps:
       - uses: actions/checkout@v4
       - run: sed -i 's/harborline-account/attacker-account/' index.html
